@@ -33,26 +33,25 @@ React Router
 Axios
 CSS3
 Node.js and npm
-
 Prerequisites
 
-Before running the project, make sure you have:
+Before running the project, make sure you have the following installed:
 
 Git
 Java JDK 17 or later
 Node.js and npm
 MySQL
 Installation
-1. Clone the repository
+1. Clone the Repository
 git clone https://github.com/Sarthak-Jangam/SpendWise.git
 cd SpendWise
-2. Set up the Backend
+2. Set Up the Backend
 
 Navigate to the backend directory:
 
 cd spendwise-backend
 
-Open:
+Open the following file:
 
 src/main/resources/application.properties
 
@@ -68,17 +67,17 @@ application.security.jwt.secret-key=your_secret_key
 
 Start the Spring Boot application using your IDE or Maven.
 
-3. Set up the Frontend
+3. Set Up the Frontend
 
 Open a new terminal and navigate to the frontend directory:
 
 cd spendwise-frontend
 
-Install the dependencies:
+Install the required dependencies:
 
 npm install
 
-Create a .env file in the frontend root directory:
+Create a .env file in the frontend root directory and add:
 
 VITE_API_URL=http://localhost:8080/api
 
@@ -87,20 +86,21 @@ Start the development server:
 npm run dev
 Running the Application
 
-After starting both applications:
+After starting both the backend and frontend:
 
-Backend: http://localhost:8080
-Frontend: http://localhost:5173
+Application	URL
+Backend	http://localhost:8080
+Frontend	http://localhost:5173
 
 Open the frontend URL in your browser to use SpendWise.
 
 API Endpoints
-Method	Endpoint	            Description
-POST	  /api/auth/register	Register a new user
-POST	  /api/auth/login	    Login and receive a JWT
-POST	  /api/expenses	      Create a new expense
-GET	    /api/expenses	      Get expenses for the logged-in user
-DELETE  /api/expenses/{id}	Delete an expense
+Method	Endpoint	Description
+POST	/api/auth/register	Register a new user
+POST	/api/auth/login	Login and receive a JWT
+POST	/api/expenses	Create a new expense
+GET	/api/expenses	Get expenses for the logged-in user
+DELETE	/api/expenses/{id}	Delete an expense
 
 Expense endpoints require authentication.
 
@@ -108,11 +108,11 @@ Authentication
 
 SpendWise uses Spring Security and JSON Web Tokens (JWT) for authentication.
 
-After a successful login, the user receives a JWT. The token is used to authenticate requests to protected expense endpoints.
+After a successful login, the user receives a JWT. This token is used to authenticate requests to protected expense endpoints.
 
 Each user's expenses are associated with their account, ensuring that users can only access their own expense data.
 
 Database
 
-SpendWise uses MySQL for data storage.
+SpendWise uses MySQL for storing user and expense data.or data storage.
 
