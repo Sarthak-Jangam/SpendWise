@@ -33,18 +33,7 @@ React Router
 Axios
 CSS3
 Node.js and npm
-Project Structure
-SpendWise/
-├── spendwise-backend/
-│   └── src/
-│       └── main/
-│           ├── java/
-│           └── resources/
-│
-└── spendwise-frontend/
-    ├── src/
-    ├── public/
-    └── package.json
+
 Prerequisites
 
 Before running the project, make sure you have:
