@@ -1,0 +1,211 @@
+.dashboard-page {
+    padding: 2rem 4rem;
+}
+
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 2.5rem;
+    align-items: flex-start;
+}
+
+.dashboard-left, .dashboard-right {
+    display: flex;
+    flex-direction: column;
+    gap: 2.5rem;
+}
+
+.card {
+    background-color: var(--card-background);
+    padding: 1.5rem 2rem;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.07);
+}
+
+/* Specific Cards */
+.summary-card h1 { font-weight: 500; color: var(--secondary-text); }
+.summary-card .total-amount {
+    font-size: 3rem;
+    font-weight: 700;
+    color: var(--primary-purple);
+    background-color: #f0ebff;
+    padding: 1.5rem;
+    border-radius: 15px;
+    margin-top: 1rem;
+}
+
+.profile-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.profile-card h4 { font-size: 1.2rem; margin: 0; }
+.profile-card button {
+    background: var(--card-background);
+    border: 1px solid var(--border-color);
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+
+.expense-list-card h2, .add-expense-form h3 { margin-top: 0; }
+.expense-item {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 1rem 0; border-bottom: 1px solid var(--border-color);
+}
+.expense-info { display: flex; align-items: center; gap: 1rem; }
+.expense-icon {
+    font-size: 1.5rem; color: var(--primary-purple); background-color: #f0ebff;
+    border-radius: 8px; padding: 8px; display: inline-flex;
+}
+.expense-details .description { font-weight: 600; }
+.expense-details .category { font-size: 0.8rem; color: var(--secondary-text); }
+.expense-amount { font-weight: 600; }
+.delete-button {
+    background: var(--delete-red-light); color: var(--delete-red);
+    border: none; border-radius: 8px; width: 30px; height: 30px;
+    cursor: pointer; display: flex; align-items: center; justify-content: center;
+}
+
+.form-group input[type="text"],
+.form-group input[type="number"],
+.form-group input[type="date"] {
+    width: 100%; border: none; border-bottom: 2px solid var(--border-color);
+    padding: 0.5rem 0; font-size: 1rem; background: transparent; box-sizing: border-box;
+}
+.form-group input:focus { outline: none; border-bottom-color: var(--primary-purple); }
+.add-expense-form button {
+    width: 100%; padding: 0.8rem; border: none; border-radius: 10px;
+    background-color: var(--primary-purple); color: white;
+    font-size: 1rem; font-weight: bold; cursor: pointer; margin-top: 1rem;
+}
+
+
+.modal-backdrop {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    background: white;
+    padding: 2rem;
+    border-radius: 12px;
+    width: 90%;
+    max-width: 500px;
+}
+
+
+@media (max-width: 992px) {
+    .dashboard-grid {
+        grid-template-columns: 1fr; 
+    }
+}
+
+
+.modal-content .form-actions {
+    display: flex;
+    justify-content: flex-end; 
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+
+.modal-content button {
+    padding: 0.6rem 1.2rem;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.modal-content button:hover {
+    transform: translateY(-2px); 
+}
+
+.modal-content .btn-primary {
+    background-color: var(--primary-purple);
+    color: white;
+}
+
+.modal-content .btn-secondary {
+    background-color: #e2e8f0;
+    color: #4a5568;
+}
+
+
+.expense-actions {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.action-button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 1rem;
+    color: var(--secondary-text); 
+    transition: color 0.2s;
+    padding: 5px;
+}
+
+.action-button.edit-button:hover {
+    color: #007bff; 
+}
+
+.action-button.delete-button:hover {
+    color: var(--delete-red); 
+}
+
+
+.list-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.list-header h2 {
+    margin: 0;
+    border: none;
+    padding: 0;
+}
+
+.filters {
+    display: flex;
+    gap: 1rem;
+}
+
+.filters select {
+    padding: 0.5rem;
+    border-radius: 8px;
+    border: 1px solid var(--border-color);
+    background-color: var(--card-background);
+    color: var(--primary-text);
+}
+
+
+
+.profile-card button {
+    background-color: #e53e3e;
+    color: white;
+    border: none;
+    padding: 0.6rem 1.2rem;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.profile-card button:hover {
+    background-color: #c53030; 
+}

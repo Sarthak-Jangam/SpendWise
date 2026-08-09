@@ -1,0 +1,21 @@
+# React / Node
+node_modules/
+.vite/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Java / Spring Boot
+target/
+*.class
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
