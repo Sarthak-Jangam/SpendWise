@@ -58,7 +58,7 @@ Follow these instructions to get the project running on your local machine.
 2.  **Set up the Backend (Spring Boot):**
     - Navigate to the backend directory:
       ```bash
-      cd expense-tracker-backend
+      cd spendwise-backend
       ```
     - Open the `src/main/resources/application.properties` file.
     - Update the `spring.datasource.url`, `spring.datasource.username`, and `spring.datasource.password` properties to match       your local MySQL configuration.
@@ -68,7 +68,7 @@ Follow these instructions to get the project running on your local machine.
 3.  **Set up the Frontend (React):**
     - Open a new terminal and navigate to the frontend directory:
       ```bash
-      cd expense-tracker-frontend
+      cd spendwise-frontend
       ```
     - Install the necessary dependencies:
       ```bash
